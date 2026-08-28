@@ -60,6 +60,7 @@ flowchart TD
 > 不打算考试？跳过这段，专注拿各门课 certificate 就够了 ✅
 
 - **报名资格**：目前仅限 partner companies，暂不开放个人注册
+- **没有 partner company 怎么办**（2026-08-28 update）：三条路：所在公司加入 [Claude Partner Network](https://claude.com/partners)（公司免费）；自己的公司符合条件直接申请；或者加入现有 partner 公司的 roster，用对方的 partner 资格报名。第三条路的流程见 [YAID 的注册指南](https://youraidept.com/network/claude-certification)（注：YAID 是 partner 公司，付费会员制，证书归个人所有）
 - **国内报考**：能否参加不确定；小红书有抱团报名的帖子，注意避开收费培训机构
 - **考试费用**：$49.99（优惠价）或 $99（原价），取决于公司和报名时间
 - **出成绩时间**：七天内
