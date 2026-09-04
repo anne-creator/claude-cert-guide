@@ -82,3 +82,7 @@ flowchart TD
   <br/><br/>
   <strong>小红书 @Anne &nbsp;|&nbsp; 小红书号：559492802</strong>
 </div>
+
+## Free practice exams
+
+- [Free timed practice exams for all four Claude certifications](https://youraidept.com/network/claude-certification-practice-exam): full-length mocks drawn to the published domain weights (60/120 for CCAR-F and CCAO-F, 53/120 for CCDV-F), scored against the 720 pass mark with a per-domain breakdown and explanations. 250 original questions, no sign-up, from YAID, a Claude Partner Network firm.
